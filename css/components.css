@@ -36,6 +36,8 @@
   border-radius: var(--radius-lg);
   padding: 18px 20px;
   box-shadow: var(--shadow-sm);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .card-compact {
@@ -298,6 +300,8 @@
   border-radius: var(--radius-md);
   overflow: hidden;
   background: var(--bg-code);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .editor-toolbar {
@@ -389,6 +393,8 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .terminal-output {
@@ -548,6 +554,7 @@
 
 .select-inline {
   width: auto;
+  max-width: 100%;
   padding: 5px 10px;
   font-size: 13px;
 }
@@ -653,6 +660,8 @@
   display: flex;
   flex-direction: column;
   gap: 10px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .list-row {
@@ -665,6 +674,7 @@
   border-radius: var(--radius-md);
   background: var(--bg-surface);
   transition: border-color var(--transition-fast), background var(--transition-fast);
+  flex-wrap: wrap;
 }
 
 .list-row.clickable {
@@ -713,4 +723,41 @@
 
 @keyframes spin {
   to { transform: rotate(360deg); }
+}
+
+@media (max-width: 640px) {
+  .page-title {
+    font-size: 20px;
+  }
+
+  .card {
+    padding: 14px;
+  }
+
+  .editor-body {
+    min-height: 230px;
+  }
+
+  .editor-highlight,
+  .editor-textarea {
+    min-height: 230px;
+    font-size: 12.5px;
+    padding: 10px 10px;
+  }
+
+  .editor-gutter {
+    width: 34px;
+    font-size: 12px;
+    padding: 10px 6px 10px 2px;
+  }
+
+  .code-block {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .tab-btn {
+    padding: 5px 9px;
+    font-size: 12.5px;
+  }
 }
