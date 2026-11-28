@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: developer-practice-lab
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
